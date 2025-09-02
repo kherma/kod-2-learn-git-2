@@ -1,0 +1,26 @@
+:root {
+  --dark: #2d3436;
+  --light: #dfe6e9;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  -webkit-font-smoothing: antialiased;
+  font-family: "Times New Roman", Times, serif;
+  line-height: 1.5;
+  font-size: 1rem;
+  background-color: var(--dark);
+  color: var(--light);
+}
