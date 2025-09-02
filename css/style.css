@@ -1,7 +1,13 @@
+/* Variables */
+
 :root {
   --dark: #2d3436;
-  --light: #f7f1e3;
+  --light-100: #f7f1e3;
+  --light-200: #d1ccc0;
+  --light-300: #aaa69d;
 }
+
+/* Reset */
 
 *,
 *::before,
@@ -18,9 +24,71 @@ body {
 
 body {
   -webkit-font-smoothing: antialiased;
-  font-family: "Times New Roman", Times, serif;
+  font-family: Georgia, "Times New Roman", Times, serif;
   line-height: 1.5;
   font-size: 1rem;
-  background-color: var(--light);
+  background-color: var(--light-200);
   color: var(--dark);
+}
+
+p,
+h1 {
+  overflow-wrap: break-word;
+}
+
+p {
+  text-wrap: pretty;
+}
+
+h1 {
+  text-wrap: balance;
+}
+
+.main {
+  height: 100%;
+  display: grid;
+  place-items: center;
+}
+
+/* Poem */
+
+.article {
+  padding: 4rem 3rem;
+  box-shadow: 0 0.15rem 0.5rem rgba(45, 52, 54, 0.3);
+  background-color: var(--light-100);
+  display: flex;
+  flex-flow: column nowrap;
+  gap: 2rem;
+}
+
+.article__header {
+  border-bottom: 1px solid var(--light-300);
+  padding-bottom: 1rem;
+}
+.article__header-title {
+  font-size: 2.5rem;
+}
+.article__header-author {
+  font-size: 1.2rem;
+}
+
+.article__main {
+  display: grid;
+  gap: 1rem;
+}
+
+.article__footer {
+  margin-top: auto;
+  border-top: 1px solid var(--light-300);
+  padding-top: 1rem;
+}
+.article__footer-metadata {
+  font-size: 0.9rem;
+}
+
+@media (width < 530px) {
+  .article {
+    padding: 2rem;
+    height: 100%;
+  }
 }
